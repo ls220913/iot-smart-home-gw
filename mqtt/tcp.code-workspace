@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../../Code/tcp"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"client2.c": "c",
+			"my_head.h": "c",
+			"stdio.h": "c",
+			"typeinfo": "c",
+			"unistd.h": "c",
+			"pack.h": "c",
+			"cmath": "c",
+			"client.h": "c",
+			"server.h": "c",
+			"sql.h": "c",
+			"cjson.h": "c"
+		}
+	}
+}

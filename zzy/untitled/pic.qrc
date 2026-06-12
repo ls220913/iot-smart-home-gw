@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>picture/background.png</file>
+        <file>picture/fan_off.png</file>
+        <file>picture/fan_on.png</file>
+        <file>picture/light_off.png</file>
+        <file>picture/light_on.png</file>
+        <file>picture/sound_off.png</file>
+        <file>picture/sound_on.png</file>
+        <file>picture/closedoor.png</file>
+        <file>picture/opendoor.png</file>
+        <file>picture/lamp_off.png</file>
+        <file>picture/lamp_on.png</file>
+    </qresource>
+</RCC>
